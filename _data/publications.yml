@@ -11,8 +11,10 @@ main:
     authors: <strong>Aref Azizpour</strong>, Tai D. Nguyen, Matthew C. Stamm
     conference_short: NeurIPS
     conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2026.
+    pdf: https://openreview.net/pdf?id=pnZvRHgjWk
+    page: https://arefazizpour.github.io/VFSD-NeurIPS2026/
+    code: https://github.com/arefazizpour/VFSD-NeurIPS2026
     notes: Oral Presentation
-    # pdf: ADD_LINK_WHEN_AVAILABLE
     # image: ./assets/img/vfsd.png
 
   - title: "Seeing the Unseen: Enhancing Synthetic Video Detector Transferability to New AI Video Generation Models via Virtual Generators"
